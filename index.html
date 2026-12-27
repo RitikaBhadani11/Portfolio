@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritika Bhadani | SDE-1 & Full-Stack Backend Engineer</title>
+  <meta name="description"
+    content="Portfolio of Ritika Bhadani — SDE-1 at Trustt (Novopay) & B.Tech CSE student at VIT Bhopal. Java, Spring Boot, Microservices, Kafka, Redis, AWS, and MERN Stack." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Background Glow -->
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>Ritika<span class="logo-accent">.dev</span><span
+          class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#credentials" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            SDE-1 @ Trustt (formerly Novopay) &bull; Bengaluru
+          </div>
+          <h1 class="hero-title">
+            Hi, I'm <span class="gradient-text">Ritika Bhadani</span>
+          </h1>
+          <p class="hero-subtitle">
+            <span class="mono-tag">&gt;</span>
+            <span id="typed-role">Backend &amp; Microservices Engineer</span><span class="cursor">|</span>
+          </p>
+          <p class="hero-description">
+            <strong>SDE-1 at Trustt (formerly Novopay)</strong> in Bengaluru, crafting scalable backend systems and
+            fintech microservices with <strong>Java, Spring Boot, SQL, Apache Kafka, Redis, and AWS</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#experience" class="btn btn-primary">Explore Experience</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="mailto:ritikabhadani98@gmail.com" class="social-pill" title="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              ritikabhadani98@gmail.com
+            </a>
+            <a href="tel:+918298919900" class="social-pill" title="Phone">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg>
+              +91 82989 19900
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill"
+              title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill" title="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                </path>
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="terminal-window">
+            <div class="code-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="code-filename">ritika@trustt:~ — bash</span>
+            </div>
+            <div class="terminal-body" id="terminal-body">
+              <div class="term-line"><span class="term-prompt">$</span> whoami</div>
+              <div class="term-out">Ritika Bhadani — SDE-1 @ Trustt (Novopay)</div>
+              <div class="term-line"><span class="term-prompt">$</span> cat stack.txt</div>
+              <div class="term-out">Java | Spring Boot | Spring MVC | Microservices | Kafka | Redis | MySQL</div>
+              <div class="term-line"><span class="term-prompt">$</span> <span class="term-hint">Try clicking a command below or typing 'help':</span></div>
+            </div>
+            <div class="terminal-chips">
+              <button type="button" class="term-chip" data-cmd="help">help</button>
+              <button type="button" class="term-chip" data-cmd="experience">experience</button>
+              <button type="button" class="term-chip" data-cmd="projects">projects</button>
+              <button type="button" class="term-chip" data-cmd="skills">skills</button>
+              <button type="button" class="term-chip" data-cmd="clear">clear</button>
+            </div>
+            <form class="terminal-input-row" id="terminal-form">
+              <span class="term-prompt">$</span>
+              <input type="text" id="terminal-input" placeholder="Type a command (e.g. help)..." autocomplete="off" />
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Stats -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01. About Me</span>
+          <h2 class="section-title">Building Scalable Systems &amp; Modern Web Apps</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <p>
+              I am an <strong>SDE-1 at Trustt (formerly Novopay)</strong> in Bengaluru, with a B.Tech in Computer
+              Science and Engineering from <strong>VIT Bhopal University</strong> (CGPA: 8.91/10).
+            </p>
+            <p>
+              My focus lies in designing reliable, high-throughput backend microservices in <strong>Java and Spring
+                Boot</strong>—particularly for banking, digital distribution, and enterprise admin workflows using
+              SQL, Apache Kafka, Redis, and AWS.
+            </p>
+          </div>
+
+          <div class="stats-grid reveal">
+            <div class="stat-card card">
+              <div class="stat-value">8.91<span class="stat-unit">/10</span></div>
+              <div class="stat-label">B.Tech CSE CGPA</div>
+            </div>
+            <div class="stat-card card">
+              <div class="stat-value">Top 5%</div>
+              <div class="stat-label">NPTEL Nationwide (1544)</div>
+            </div>
+            <div class="stat-card card">
+              <div class="stat-value">50%</div>
+              <div class="stat-label">Faster Load Times</div>
+            </div>
+            <div class="stat-card card">
+              <div class="stat-value">3x</div>
+              <div class="stat-label">Ideathon Healthcare Reach</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02. Experience</span>
+          <h2 class="section-title">Where I've Worked</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Trustt -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">SDE-1</h3>
+                  <p class="exp-company">Trustt (formerly Novopay) &bull; Bengaluru, Karnataka</p>
+                </div>
+                <span class="exp-date">July 2026 – Present</span>
+              </div>
+              <ul class="exp-list">
+                <li>
+                  Worked closely with <strong>HDFC Bank</strong> to develop and maintain backend microservices for
+                  banking and digital distribution workflows using <strong>Java, Spring Boot, REST APIs, and
+                    SQL</strong>.
+                </li>
+                <li>
+                  Developed and integrated banking APIs for transactions, agent onboarding, loan journeys, account
+                  management, and other financial workflows across <strong>V1 and V2 APIs</strong>, implementing
+                  business logic, validations, database operations, and third-party integrations.
+                </li>
+                <li>
+                  Worked extensively with <strong>Apache Kafka, Redis, AWS, SQL, Gradle</strong>, and
+                  microservices architecture to build scalable and reliable backend services.
+                </li>
+                <li>
+                  Contributed to the <strong>DDP Admin Portal</strong> for agent, employee, and corporate partner
+                  management (onboarding, reactivation, approval, notification, and compliance workflows) while
+                  debugging issues across APIs, databases, caching, and distributed services.
+                </li>
+              </ul>
+              <div class="tech-tags">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>Microservices</span>
+                <span>Apache Kafka</span>
+                <span>Redis</span>
+                <span>AWS</span>
+                <span>SQL</span>
+                <span>Gradle</span>
+                <span>REST APIs</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Trustt Intern -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Software Development Engineer Intern</h3>
+                  <p class="exp-company">Trustt (formerly Novopay) &bull; Bengaluru, Karnataka</p>
+                </div>
+                <span class="exp-date">Jan 2026 – June 2026</span>
+              </div>
+              <ul class="exp-list">
+                <li>
+                  Contributed to backend microservices for banking and digital distribution workflows using
+                  <strong>Java, Spring Boot, RESTful APIs, and SQL</strong>.
+                </li>
+                <li>
+                  Assisted in building and testing APIs, database operations, and admin portal workflows before
+                  transitioning into a full-time SDE-1 role.
+                </li>
+              </ul>
+              <div class="tech-tags">
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>RESTful APIs</span>
+                <span>SQL</span>
+                <span>Gradle</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bluestock Fintech -->
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-role">Software Development Engineer Intern</h3>
+                  <p class="exp-company">Bluestock Fintech &bull; Remote</p>
+                </div>
+                <span class="exp-date">Dec 2024 – Jan 2025</span>
+              </div>
+              <ul class="exp-list">
+                <li>
+                  Developed <strong>Invest.io</strong>, a full-stack web application and REST API for analyzing
+                  Nifty-100 companies' financial data using the <strong>MERN stack</strong> with <strong>JWT
+                    authentication</strong>, enabling secure access to financial analytics.
+                </li>
+                <li>
+                  Integrated RESTful APIs to fetch real-time balance sheets, profit &amp; loss, and cash flow data,
+                  while optimizing backend scalability and financial data visualization for improved market insights.
+                </li>
+              </ul>
+              <div class="tech-tags">
+                <span>MongoDB</span>
+                <span>Express.js</span>
+                <span>React.js</span>
+                <span>Node.js</span>
+                <span>JWT</span>
+                <span>REST APIs</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03. Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Agent Reactivation System -->
+          <article class="project-card card reveal">
+            <div class="project-top">
+              <span class="project-date">Admin Portal</span>
+              <span class="project-badge">Java &amp; Spring Boot</span>
+            </div>
+            <h3 class="project-title">Agent Reactivation System (Admin Portal)</h3>
+            <ul class="project-points">
+              <li>Designed and implemented a multi-tenant agent reactivation workflow enabling administrators to list,
+                validate, review, and approve or reject reactivation requests.</li>
+              <li>Built RESTful APIs with schema-level request validation, distributed request tracing, DAO/DTO
+                persistence, pre-check validations for pending applications, and audit-compliant journey logging.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>SQL</span>
+              <span>RESTful APIs</span>
+            </div>
+          </article>
+
+          <!-- Agent Bulk Deboarding System -->
+          <article class="project-card card reveal">
+            <div class="project-top">
+              <span class="project-date">Admin Portal</span>
+              <span class="project-badge">Batch Processing</span>
+            </div>
+            <h3 class="project-title">Agent Bulk Deboarding System (Admin Portal)</h3>
+            <ul class="project-points">
+              <li>Developed an end-to-end bulk deboarding pipeline supporting bulk file upload validation, paginated
+                request tracking, detailed record inspection, and a maker-checker approval workflow.</li>
+              <li>Implemented asynchronous batch processing, structured exception handling, and transactional
+                consistency to ensure reliable high-volume agent offboarding.</li>
+            </ul>
+            <div class="tech-tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>Batch Processing</span>
+              <span>SQL</span>
+              <span>RESTful APIs</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04. Technical Skills</span>
+          <h2 class="section-title">Tools &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category card reveal">
+            <h3>Programming Language</h3>
+            <div class="skill-pills">
+              <span>Java</span>
+            </div>
+          </div>
+
+          <div class="skill-category card reveal">
+            <h3>Frameworks &amp; Backend</h3>
+            <div class="skill-pills">
+              <span>Spring Boot</span>
+              <span>Spring MVC</span>
+              <span>REST APIs</span>
+              <span>Microservices</span>
+            </div>
+          </div>
+
+          <div class="skill-category card reveal">
+            <h3>Database, Messaging &amp; Caching</h3>
+            <div class="skill-pills">
+              <span>MySQL</span>
+              <span>SQL</span>
+              <span>Apache Kafka</span>
+              <span>Redis</span>
+            </div>
+          </div>
+
+          <div class="skill-category card reveal">
+            <h3>Build &amp; Tools</h3>
+            <div class="skill-pills">
+              <span>Gradle</span>
+              <span>Git</span>
+              <span>Postman</span>
+              <span>IntelliJ IDEA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education, Achievements & Certifications -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05. Credentials</span>
+          <h2 class="section-title">Education, Achievements &amp; Certifications</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Education -->
+          <div class="credential-box card reveal">
+            <h3 class="cred-heading">Education</h3>
+            <div class="edu-item">
+              <div class="edu-top">
+                <h4>B.Tech. in Computer Science and Engineering</h4>
+                <span class="edu-year">2026</span>
+              </div>
+              <p class="edu-school">VIT Bhopal University</p>
+              <p class="edu-gpa">CGPA: <strong>8.91 / 10</strong></p>
+            </div>
+          </div>
+
+          <!-- Achievements -->
+          <div class="credential-box card reveal">
+            <h3 class="cred-heading">Achievements</h3>
+            <ul class="cred-list">
+              <li>
+                <strong>Hackathon Recognition:</strong> Recognized as <em>Next-Gen Thinker</em> at Providence Leap
+                Ideathon for proposing a web app-based solution with SMS/voice-enabled healthcare access, enabling
+                <strong>3x broader access</strong> and <strong>30% more accurate records</strong> using ML-driven input
+                validation.
+              </li>
+              <li>
+                <strong>NPTEL Elite Certification – Marketing Analytics (IIT Kharagpur):</strong> Achieved Elite
+                Certification with a score of <strong>82%</strong>, securing a position in the <strong>top 5% of 1544
+                  candidates</strong> nationwide.
+              </li>
+            </ul>
+          </div>
+
+          <!-- Certifications -->
+          <div class="credential-box card reveal cred-full">
+            <h3 class="cred-heading">Certifications</h3>
+            <div class="cert-grid">
+              <div class="cert-item">
+                <span class="cert-title">Getting Started with AWS Services Fundamentals</span>
+                <span class="cert-meta">SimpliLearn &bull; Nov 2025</span>
+              </div>
+              <div class="cert-item">
+                <span class="cert-title">Winter Internship Technical Training Program</span>
+                <span class="cert-meta">Indian Space Lab &bull; Jan 2025</span>
+              </div>
+              <div class="cert-item">
+                <span class="cert-title">Cloud Computing</span>
+                <span class="cert-meta">IIT Kharagpur &bull; Apr 2024</span>
+              </div>
+              <div class="cert-item">
+                <span class="cert-title">Bits and Bytes of Computer Networking</span>
+                <span class="cert-meta">Coursera &bull; Dec 2023</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">06. Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Get in Touch</h3>
+            <p>
+              Whether you want to discuss backend architecture, full-stack opportunities, or collaborate on a project,
+              feel free to reach out!
+            </p>
+            <div class="contact-methods">
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:ritikabhadani98@gmail.com" class="contact-value">ritikabhadani98@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="ritikabhadani98@gmail.com" title="Copy email">Copy</button>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:+918298919900" class="contact-value">+91 82989 19900</a>
+                </div>
+                <button class="copy-btn" data-copy="+918298919900" title="Copy phone">Copy</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="year"></span> Ritika Bhadani.</p>
+      <a href="#hero" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
